@@ -11,7 +11,7 @@ RUN set -eux; \
     git config --global user.name "Deployer"; \
     git config --global user.email "it-gruppa@foreningenbs.no"
 
-COPY --from=astral/uv:0.13.16@sha256:492bbd8e3e2c99944a4c1d7b27710e89394d969552b744997797029223094c09 /uv /uvx /bin/
+COPY --from=astral/uv:0.13.17@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9 /uv /uvx /bin/
 ENV UV_PYTHON_DOWNLOADS=never
 
 WORKDIR /code
